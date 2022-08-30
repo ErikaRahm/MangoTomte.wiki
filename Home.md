@@ -2,12 +2,12 @@
 <!DOCTYPE html>
 <html>
     <head>
-        My journey to become a IT:Front-end Developer
+        My journey to become a IT:Front-end Developer!
     </head>
 <h1>MangoTomte</h1>
     <body>
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/220px-Hapus_Mango.jpg"/>
-        <em>this is the most challenging but the most fun so far</em>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/220px-Hapus_Mango.jpg"/>****
+       <em>this is the most challenging but the most fun so far</em>
         <p> My hobbie is to play ps5 <strong>and walk in the woods</strong> and watch series</p>
 
 [This is my Axolotl. They are my Boys :-)](https://www.instagram.com/axolotl_brothers_orjantony/)
